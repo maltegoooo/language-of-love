@@ -5,6 +5,13 @@ Three.js animation inspired by the "language of love" reel.
 
 Everything is procedural: no models, no image assets, no build step.
 
+## Live (phone + PC)
+
+**https://maltegoooo.github.io/language-of-love/**
+
+Works on any phone or PC browser over HTTPS (GitHub Pages, served from `main`).
+Source repository: https://github.com/maltegoooo/language-of-love
+
 ## Run it
 
 ```powershell
