@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#030207" />
+    <title>Language_of_Love</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div id="stage" aria-label="A rose made of I love you in 117 languages"></div>
+    <div class="vignette" aria-hidden="true"></div>
+
+    <div id="ui">
+      <div class="stats" aria-live="off">
+        <div class="stat">
+          <div class="label">sentences</div>
+          <div class="value">
+            <span id="sent">0</span><span class="total">/ 22,186</span>
+          </div>
+        </div>
+        <div class="stat">
+          <div class="label">languages</div>
+          <div class="value">
+            <span id="lang">0</span><span class="total">/ 117</span>
+          </div>
+        </div>
+      </div>
+
+      <button id="replay" type="button" title="Replay (R)">↻ replay</button>
+
+      <div id="quote">
+        Love has no language,<br />
+        yet every language knows how to express it.
+      </div>
+
+      <div class="progress" aria-hidden="true"><i id="progressFill"></i></div>
+
+      <div class="phases" aria-hidden="true">
+        <span class="phase" style="--dot: #ff5c93"><i></i>bud</span>
+        <span class="phase" style="--dot: #46e58f"><i></i>stem</span>
+        <span class="phase" style="--dot: #ff5c93"><i></i>bloom</span>
+        <span class="phase" style="--dot: #ff7ab0"><i></i>quote</span>
+      </div>
+      <div id="timer">00:00</div>
+    </div>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
